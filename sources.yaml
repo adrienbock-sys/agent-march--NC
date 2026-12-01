@@ -1,0 +1,46 @@
+# Sources publiques sur le marché calédonien. Ajoutez-en via PR.
+# type : rss | opendatasoft | datagouvfr | page
+# page = extraction des liens de la page (filtrés par mots-clés si "keywords")
+sources:
+  # --- Statistiques & économie ---
+  - {id: isee, name: "ISEE – Institut de la statistique", category: statistiques, type: page, url: "https://www.isee.nc"}
+  - {id: ieom-nc, name: "IEOM – Nouvelle-Calédonie", category: monnaie-credit, type: page, url: "https://www.ieom.fr/nouvelle-caledonie/"}
+  - {id: ieom-rss, name: "IEOM – flux actualités", category: monnaie-credit, type: rss, url: "https://www.ieom.fr/spip.php?page=backend"}
+  - {id: afd-nc, name: "AFD – Nouvelle-Calédonie", category: financement, type: page, url: "https://www.afd.fr/fr/page-region-pays/nouvelle-caledonie"}
+  - {id: ird-nc, name: "IRD – Nouvelle-Calédonie", category: recherche, type: page, url: "https://www.ird.fr/nouvelle-caledonie"}
+  - {id: cafat, name: "CAFAT (emploi, cotisants)", category: emploi, type: page, url: "https://www.cafat.nc"}
+
+  # --- Open data ---
+  - {id: data-gouv-nc, name: "data.gouv.nc – catalogue open data", category: open-data, type: opendatasoft, url: "https://data.gouv.nc", query: ""}
+  - {id: data-gouv-nc-ridet, name: "data.gouv.nc – entreprises / RIDET", category: entreprises, type: opendatasoft, url: "https://data.gouv.nc", query: "entreprise"}
+  - {id: data-gouv-fr-nc, name: "data.gouv.fr – jeux sur la NC", category: open-data, type: datagouvfr, query: "nouvelle-calédonie"}
+
+  # --- Droit & Journal officiel ---
+  - {id: juridoc-jonc, name: "Juridoc – Journal officiel NC", category: juridique, type: page, url: "https://juridoc.gouv.nc/JuriDoc/JdWebE.nsf/Juristart?openpage"}
+
+  # --- Marchés publics ---
+  - {id: marches-publics-nc, name: "Marchés publics NC", category: marches-publics, type: page, url: "https://www.marchespublics.nc"}
+
+  # --- Institutions ---
+  - {id: gouv-nc, name: "Gouvernement NC – actualités", category: institutions, type: rss, url: "https://gouv.nc/rss.xml"}
+  - {id: haut-commissariat, name: "Haut-commissariat de la République", category: institutions, type: page, url: "https://www.nouvelle-caledonie.gouv.fr"}
+  - {id: congres, name: "Congrès de la NC", category: institutions, type: page, url: "https://www.congres.nc"}
+  - {id: province-sud, name: "Province Sud", category: institutions, type: page, url: "https://www.province-sud.nc"}
+  - {id: province-nord, name: "Province Nord", category: institutions, type: page, url: "https://www.province-nord.nc"}
+  - {id: province-iles, name: "Province des îles Loyauté", category: institutions, type: page, url: "https://www.province-iles.nc"}
+  - {id: noumea, name: "Ville de Nouméa", category: institutions, type: page, url: "https://www.ville-noumea.nc"}
+  - {id: douane, name: "Douanes NC (commerce extérieur)", category: commerce-exterieur, type: page, url: "https://douane.gouv.nc"}
+  - {id: dfpc, name: "DFPC – formation professionnelle", category: emploi, type: page, url: "https://www.dfpc.gouv.nc"}
+
+  # --- Organisations économiques ---
+  - {id: cci, name: "CCI NC", category: organisations-eco, type: page, url: "https://www.cci.nc"}
+  - {id: cma, name: "Chambre de métiers et de l'artisanat", category: organisations-eco, type: page, url: "https://www.cma.nc"}
+  - {id: medef, name: "MEDEF NC", category: organisations-eco, type: page, url: "https://www.medef.nc"}
+  - {id: cpme, name: "CPME NC", category: organisations-eco, type: page, url: "https://www.cpme.nc"}
+  - {id: adecal, name: "ADECAL Technopole", category: innovation, type: page, url: "https://www.adecal.nc"}
+  - {id: opt, name: "OPT NC", category: entreprises-publiques, type: page, url: "https://www.opt.nc"}
+  - {id: bci, name: "BCI", category: banques, type: page, url: "https://www.bci.nc"}
+
+  # --- Presse économique ---
+  - {id: lnc, name: "Les Nouvelles Calédoniennes", category: presse, type: rss, url: "https://www.lnc.nc/rss.xml"}
+  - {id: nc1ere, name: "NC la 1ère", category: presse, type: rss, url: "https://la1ere.francetvinfo.fr/nouvellecaledonie/rss"}
